@@ -312,6 +312,11 @@
           "name": "UnixLi Discord Timestamp Generator",
           "url": "https://unixli.com/discord-timestamp/",
           "description": "Generates Discord timestamp tags (<t:unix:F>, :R and the other style flags) from a Unix time or an ISO date, in the browser."
+        },
+        {
+          "name": "BdfdAPI",
+          "url": "https://www.bdfdapi.xyz",
+          "description": "Free API for Bot Designer for Discord developers, with welcome and rank cards, captcha, transcripts, reminders, reaction roles and a database. No API key or signup."
         }
       ]
     },
