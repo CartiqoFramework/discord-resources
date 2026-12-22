@@ -312,6 +312,11 @@
           "name": "UnixLi Discord Timestamp Generator",
           "url": "https://unixli.com/discord-timestamp/",
           "description": "Generates Discord timestamp tags (<t:unix:F>, :R and the other style flags) from a Unix time or an ISO date, in the browser."
+        },
+        {
+          "name": "Discoverse",
+          "url": "https://discoverse.net/discord",
+          "description": "Discord server list that ranks servers by live chat and voice activity, with activity history for each server."
         }
       ]
     },
