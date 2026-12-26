@@ -312,6 +312,11 @@
           "name": "UnixLi Discord Timestamp Generator",
           "url": "https://unixli.com/discord-timestamp/",
           "description": "Generates Discord timestamp tags (<t:unix:F>, :R and the other style flags) from a Unix time or an ISO date, in the browser."
+        },
+        {
+          "name": "Sketch Invite",
+          "url": "https://ariel-hi.github.io/sketch-invite/",
+          "description": "Builds a Discord event invitation with a title, a reminder and both full and relative timestamps. Includes templates in English, Spanish and Brazilian Portuguese."
         }
       ]
     },
