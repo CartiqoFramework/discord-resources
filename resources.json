@@ -120,6 +120,11 @@
           "name": "Anchor",
           "url": "https://anchor.cartiqolabs.com/",
           "description": "Backs up a server's channels, roles and settings, and restores the server and brings verified members back after a nuke or a deleted server."
+        },
+        {
+          "name": "Server Wrapped",
+          "url": "https://serverwrapped.com/",
+          "description": "Discord bot that creates animated GIF recaps of public channels, including activity summaries and awards such as Night Owl and Early Bird. It stores no Discord messages, lets members opt out, and works without Administrator permissions."
         }
       ]
     },
